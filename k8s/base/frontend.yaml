@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-frontend:1656dde5264f849e2fe758f01ceab719fa7f0e33
+          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-frontend:88c71791561ef9592ff646876bddd38a1dea8e36
           ports:
             - containerPort: 80
           resources:
