@@ -12,7 +12,7 @@ spec:
               value: "dev"
             - name: AWS_REGION
               value: "us-west-2"
-          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-pet-service:1656dde5264f849e2fe758f01ceab719fa7f0e33
+          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-pet-service:88c71791561ef9592ff646876bddd38a1dea8e36
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -28,7 +28,7 @@ spec:
               value: "dev"
             - name: AWS_REGION
               value: "us-west-2"
-          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-hospital-service:1656dde5264f849e2fe758f01ceab719fa7f0e33
+          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-hospital-service:88c71791561ef9592ff646876bddd38a1dea8e36
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -44,7 +44,7 @@ spec:
               value: "dev"
             - name: AWS_REGION
               value: "us-west-2"
-          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-doctor-service:1656dde5264f849e2fe758f01ceab719fa7f0e33
+          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-doctor-service:88c71791561ef9592ff646876bddd38a1dea8e36
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -60,4 +60,4 @@ spec:
               value: "dev"
             - name: API_URL
               value: "http://frontend-ingress"
-          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-frontend:1656dde5264f849e2fe758f01ceab719fa7f0e33
+          image: 304930966996.dkr.ecr.us-west-2.amazonaws.com/pet-hospital-frontend:88c71791561ef9592ff646876bddd38a1dea8e36
